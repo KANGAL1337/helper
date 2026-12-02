@@ -1,0 +1,2789 @@
+{
+  "de_ancient": [
+    {
+      "weapon": "weapon_molotov",
+      "name": "Lower Catwalk From B Entry",
+      "position": [
+        602.03333,
+        756.02832,
+        114.96149
+      ],
+      "viewangles": [
+        9.42184,
+        -80.84103
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Run + jump throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "B Doors From CT Spawn",
+      "position": [
+        -285.52197,
+        1771.96912,
+        26.4386
+      ],
+      "viewangles": [
+        -21.87195,
+        -49.70186
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Run + jump throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "B Doors From CT Spawn 1",
+      "position": [
+        -192,
+        1696,
+        24.63313
+      ],
+      "viewangles": [
+        -17.04894,
+        -51.15327
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Run + jump throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "B Doors From CT Spawn 2",
+      "position": [
+        -256.00018,
+        1727.63525,
+        24.82051
+      ],
+      "viewangles": [
+        -22.75886,
+        -49.38937
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Run + jump throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "B Doors From CT Spawn 3",
+      "position": [
+        -352,
+        1728,
+        27.54837
+      ],
+      "viewangles": [
+        -28.14181,
+        -46.45602
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Run + jump throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "B Doors From CT Spawn 4",
+      "position": [
+        -448,
+        1728,
+        29.23913
+      ],
+      "viewangles": [
+        -15.16567,
+        -49.06406
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Run + jump throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "B Doors From CT Spawn 5",
+      "position": [
+        -512,
+        1696,
+        24.68227
+      ],
+      "viewangles": [
+        -15.33771,
+        -46.83841
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Run + jump throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "B Site Smoke",
+      "position": [
+        -396.348,
+        -2011.97,
+        -153.665
+      ],
+      "viewangles": [
+        -42.58935,
+        58.31092
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Movement timing not specified (W + Jump Throw). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Catwalk Smoke",
+      "position": [
+        -2143.97,
+        1227.97,
+        131.905
+      ],
+      "viewangles": [
+        -22.96888,
+        -46.71483
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Movement timing not specified (W + Jump Throw). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Top Mid From T Spawn 1",
+      "position": [
+        -520,
+        -2224,
+        -163.25568
+      ],
+      "viewangles": [
+        -39.57796,
+        88.65355
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Run + jump throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Top Mid From T Spawn 2",
+      "position": [
+        -392,
+        -2224,
+        -163.25568
+      ],
+      "viewangles": [
+        -28.66235,
+        92.40713
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Run + jump throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Top Mid From T Spawn 3",
+      "position": [
+        -584.04968,
+        -2288,
+        -162.79756
+      ],
+      "viewangles": [
+        -34.70969,
+        88.59771
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Run + jump throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Top Mid From T Spawn 4",
+      "position": [
+        -456,
+        -2288,
+        -163.25568
+      ],
+      "viewangles": [
+        -30.36862,
+        92.05685
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Run + jump throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Top Mid From T Spawn 5",
+      "position": [
+        -328,
+        -2288,
+        -163.25568
+      ],
+      "viewangles": [
+        -31.98584,
+        94.43865
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Run + jump throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Triple: Crouch",
+      "position": [
+        -2143.97,
+        -1003.97,
+        -2.85468
+      ],
+      "viewangles": [
+        -42.36658,
+        67.46802
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "duck": true,
+      "description": "Manual review: Crouching eye height is not specified; re-record aim. Aim calculated with 62-unit eye offset."
+    }
+  ],
+  "de_anubis": [
+    {
+      "weapon": "weapon_molotov",
+      "name": "Backsite From Ebox",
+      "position": [
+        -596.0318,
+        272.26184,
+        -93.58646
+      ],
+      "viewangles": [
+        -4.58326,
+        169.27374
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Run + jump throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_molotov",
+      "name": "Backsite From Temple",
+      "position": [
+        -633.48499,
+        1193.96875,
+        36.43999
+      ],
+      "viewangles": [
+        -8.13384,
+        -155.29933
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    }
+  ],
+  "de_cache": [
+    {
+      "weapon": "weapon_flashbang",
+      "name": "A Main From Quad",
+      "position": [
+        -433.46777,
+        2244.96875,
+        1686.87122
+      ],
+      "viewangles": [
+        9.1047,
+        -31.44922
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_molotov",
+      "name": "Forklift From A Main",
+      "position": [
+        537.14722,
+        1426.03137,
+        1699.87122
+      ],
+      "viewangles": [
+        -8.29651,
+        97.43303
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_molotov",
+      "name": "Nbk From A Main",
+      "position": [
+        680.12872,
+        1499.40637,
+        1699.87122
+      ],
+      "viewangles": [
+        -2.05618,
+        144.00626
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "B Main From B Halls",
+      "position": [
+        1226.11987,
+        -598.03577,
+        1611.87122
+      ],
+      "viewangles": [
+        -16.13255,
+        -131.084
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Checkers From Heaven",
+      "position": [
+        -613.97229,
+        -765.34662,
+        1795.87122
+      ],
+      "viewangles": [
+        -2.36332,
+        14.09239
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Connector From T Spawn",
+      "position": [
+        2779.43237,
+        -28.0293,
+        1611.63513
+      ],
+      "viewangles": [
+        -8.76687,
+        -179.56041
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Run + jump throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "CT From B Main",
+      "position": [
+        433.81235,
+        -871.46387,
+        1611.87122
+      ],
+      "viewangles": [
+        -17.25747,
+        136.4962
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Garage From Connector",
+      "position": [
+        -509.14648,
+        -3.62091,
+        1661.87122
+      ],
+      "viewangles": [
+        6.13808,
+        11.43244
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    }
+  ],
+  "de_dust2": [
+    {
+      "weapon": "weapon_flashbang",
+      "name": "A Long",
+      "position": [
+        1198.98,
+        2561.03,
+        97.3123
+      ],
+      "viewangles": [
+        -2.28115,
+        -141.32887
+      ],
+      "duck": true,
+      "description": "Manual review: Crouching eye height is not specified; re-record aim. Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_flashbang",
+      "name": "A Long Anti-Clear (Right Jump)",
+      "position": [
+        1252.04944,
+        1552.04639,
+        2.02981
+      ],
+      "viewangles": [
+        4.75192,
+        -89.39884
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Throw button or strength needs verification."
+    },
+    {
+      "weapon": "weapon_flashbang",
+      "name": "A Long Flash",
+      "position": [
+        1199.2,
+        2561.03,
+        97.3258
+      ],
+      "viewangles": [
+        -0.94221,
+        -136.66342
+      ],
+      "duck": true,
+      "description": "Manual review: Crouching eye height is not specified; re-record aim. Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_flashbang",
+      "name": "A Long From CT Cross",
+      "position": [
+        1062.57202,
+        2038.02869,
+        1.76068
+      ],
+      "viewangles": [
+        -42.48607,
+        -177.9042
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_flashbang",
+      "name": "B Site From Upper Tunnels B",
+      "position": [
+        -1755.88831,
+        1064.03125,
+        32.8147
+      ],
+      "viewangles": [
+        -19.77316,
+        117.60709
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_flashbang",
+      "name": "Self Pop Flash (Bind)",
+      "position": [
+        -984.54547,
+        2553.21558,
+        0.94023
+      ],
+      "viewangles": [
+        -56.76567,
+        170.10681
+      ],
+      "description": "Manual review: Throw button or strength needs verification."
+    },
+    {
+      "weapon": "weapon_hegrenade",
+      "name": "B Main From B Site",
+      "position": [
+        -1662.77759,
+        2737.27686,
+        10.78926
+      ],
+      "viewangles": [
+        -12.27612,
+        -108.70636
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_hegrenade",
+      "name": "Catwalk HE (Run)",
+      "position": [
+        688.23285,
+        2379.9353,
+        5.14346
+      ],
+      "viewangles": [
+        -19.25766,
+        -129.86183
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_molotov",
+      "name": "A Long Doors Molotov (Walk Jump)",
+      "position": [
+        1737.42908,
+        1964.31738,
+        53.51302
+      ],
+      "viewangles": [
+        5.75752,
+        -132.93114
+      ],
+      "description": "Manual review: Movement indicated; exact timing not provided."
+    },
+    {
+      "weapon": "weapon_molotov",
+      "name": "A Short Molotov (Run)",
+      "position": [
+        -491.92602,
+        -309.72656,
+        0.62892
+      ],
+      "viewangles": [
+        -19.22574,
+        79.03256
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_molotov",
+      "name": "Anti Short Hold Fire",
+      "position": [
+        -112.969,
+        1581.97,
+        2.20341
+      ],
+      "viewangles": [
+        -16.87029,
+        -38.3623
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Movement timing not specified (Molo Run1.5s Jump Throw). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_molotov",
+      "name": "Back Plat From Upper Tunnels",
+      "position": [
+        -1936.96875,
+        1042.03125,
+        33.7565
+      ],
+      "viewangles": [
+        -15.87752,
+        94.01252
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_molotov",
+      "name": "Dumpster From Long Corner",
+      "position": [
+        1462.1731,
+        1427.71314,
+        -9.65538
+      ],
+      "viewangles": [
+        -10.25068,
+        -133.80377
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_molotov",
+      "name": "Lower Tunnels Molotov (Run)",
+      "position": [
+        -2025.87402,
+        1701.14795,
+        33.10533
+      ],
+      "viewangles": [
+        -20.62614,
+        44.67728
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_molotov",
+      "name": "Mid Doors From Lower Tunnels",
+      "position": [
+        -763.96869,
+        1334.03125,
+        -111.89641
+      ],
+      "viewangles": [
+        -2.67002,
+        26.02919
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_molotov",
+      "name": "Ninja Molotov (Run)",
+      "position": [
+        1511.72437,
+        2395.58545,
+        22.78403
+      ],
+      "viewangles": [
+        -16.4874,
+        166.77454
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_molotov",
+      "name": "Pit Molotov (Run)",
+      "position": [
+        655.62012,
+        1175.62183,
+        2.72172
+      ],
+      "viewangles": [
+        -9.2086,
+        -54.32842
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_molotov",
+      "name": "Site Molotov",
+      "position": [
+        1768.96875,
+        603.0791,
+        56.0794
+      ],
+      "viewangles": [
+        4.96274,
+        108.43884
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Run + jump throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "A Cross From Long Doors",
+      "position": [
+        860.03125,
+        790.03064,
+        1.40072
+      ],
+      "viewangles": [
+        -25.43079,
+        43.54234
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "A Cross Run Jump",
+      "position": [
+        860.031,
+        790.031,
+        4.31424
+      ],
+      "viewangles": [
+        5.03039,
+        42.69577
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Movement timing not specified (Smoke W+Jump Throw(Reach Left Door-A Cross)). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "A Ramp",
+      "position": [
+        -1273.97,
+        2098.03,
+        12.505
+      ],
+      "viewangles": [
+        -24.8573,
+        9.45028
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Movement timing not specified ((Smoke)W  +  Jump Throw). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "B Cross 2",
+      "position": [
+        -1837.97,
+        982.031,
+        40.5833
+      ],
+      "viewangles": [
+        -2.61316,
+        110.13424
+      ],
+      "description": "Manual review: Movement timing not specified (Smoke Run 2s Throw(B Cross Left)). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "B Cross 3",
+      "position": [
+        -1783.03,
+        1046.31,
+        37.9117
+      ],
+      "viewangles": [
+        -5.88409,
+        112.91398
+      ],
+      "description": "Manual review: Movement timing not specified (Smoke Run1s-Throw(B Cross Left)). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "B Door 1",
+      "position": [
+        -980.031,
+        -396.969,
+        128.69
+      ],
+      "viewangles": [
+        -30.60557,
+        96.13686
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Movement timing not specified (Smoke W+Jump Throw(B Door)). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "B Site Spread Smoke (Run 2)",
+      "position": [
+        -991.96875,
+        -982.15784,
+        130.55124
+      ],
+      "viewangles": [
+        -12.14917,
+        104.14423
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Movement indicated; exact timing not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "CT Box WaterFall 2",
+      "position": [
+        427.029,
+        1688.73,
+        3.72017
+      ],
+      "viewangles": [
+        -30.82455,
+        139.92187
+      ],
+      "duck": true,
+      "description": "Manual review: Crouching eye height is not specified; re-record aim. Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Door Runthrow",
+      "position": [
+        -299.969,
+        -1163.97,
+        77.6833
+      ],
+      "viewangles": [
+        -10.74692,
+        92.85852
+      ],
+      "description": "Manual review: Movement timing not specified ((Smoke) Door Runthrow). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Fast A Long Door 12",
+      "position": [
+        -533,
+        -754,
+        113.849
+      ],
+      "viewangles": [
+        -20.93217,
+        48.8641
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Movement timing not specified (Smoke W+Jump Throw). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Mid Door 2",
+      "position": [
+        -403.819,
+        -1051.97,
+        105.38
+      ],
+      "viewangles": [
+        -9.14078,
+        90.31358
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "duck": true,
+      "description": "Manual review: Crouching eye height is not specified; re-record aim. Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Mid Door 3",
+      "position": [
+        -299.969,
+        -1163.97,
+        77.6832
+      ],
+      "viewangles": [
+        -10.6822,
+        92.91082
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Movement timing not specified (Smoke W+Jump Throw(Mid Door)). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Mid Door WaterFall",
+      "position": [
+        375.968,
+        -464.013,
+        1.08376
+      ],
+      "viewangles": [
+        -17.54988,
+        111.63251
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "duck": true,
+      "description": "Manual review: Crouching eye height is not specified; re-record aim. Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Mid to B Top smoke",
+      "position": [
+        707.969,
+        -395.969,
+        8.02939
+      ],
+      "viewangles": [
+        -12.17146,
+        123.92481
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Movement timing not specified (W + Jump Throw(When you reach bottom Window)). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "To B Tunnels",
+      "position": [
+        1235.97,
+        2460.97,
+        97.895
+      ],
+      "viewangles": [
+        -14.21979,
+        -160.22841
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Movement timing not specified ((Smoke) Run until edge + Jumpthrow). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Top Mid",
+      "position": [
+        1004.97,
+        2379.97,
+        27.4679
+      ],
+      "viewangles": [
+        -45.55359,
+        -114.28105
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Movement timing not specified (Smoke W + Jump Throw(Top Mid)). Aim calculated with 62-unit eye offset."
+    }
+  ],
+  "de_inferno": [
+    {
+      "weapon": "weapon_flashbang",
+      "name": "Balcony Pop Flash",
+      "position": [
+        1136.14,
+        587.969,
+        117.99
+      ],
+      "viewangles": [
+        -6.81034,
+        -37.00376
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Movement timing not specified (Flash W+Jump Throw(Balcony Pop)). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_flashbang",
+      "name": "Site Flash",
+      "position": [
+        1567.92,
+        -377.94,
+        256.031
+      ],
+      "viewangles": [
+        -26.63521,
+        -28.48144
+      ],
+      "duck": true,
+      "description": "Manual review: Crouching eye height is not specified; re-record aim. Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_hegrenade",
+      "name": "Combo",
+      "position": [
+        2472.35,
+        2005.97,
+        134.505
+      ],
+      "viewangles": [
+        -0.06629,
+        159.99996
+      ],
+      "description": "Manual review: Technique or grenade type requires verification ((Molo + He) Left Click). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_molotov",
+      "name": "/)Triple",
+      "position": [
+        1038.89,
+        1852.03,
+        144.031
+      ],
+      "viewangles": [
+        -34.10478,
+        143.2597
+      ],
+      "description": "Manual review: Technique or grenade type requires verification ((Smoke/Molotov)Triple: Throw). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_molotov",
+      "name": "Banana From Top Banana",
+      "position": [
+        772.06549,
+        2129.18555,
+        136.03131
+      ],
+      "viewangles": [
+        -5.23874,
+        -144.06424
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_molotov",
+      "name": "Combo",
+      "position": [
+        2472.35,
+        2005.97,
+        134.505
+      ],
+      "viewangles": [
+        -0.06629,
+        159.99996
+      ],
+      "description": "Manual review: Technique or grenade type requires verification ((Molo + He) Left Click). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_molotov",
+      "name": "New Box From CT",
+      "position": [
+        1313.96875,
+        2645.04126,
+        134.23418
+      ],
+      "viewangles": [
+        -17.53455,
+        -179.06598
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_molotov",
+      "name": "Pit Fire",
+      "position": [
+        1915.03,
+        1235.97,
+        219.088
+      ],
+      "viewangles": [
+        9.0962,
+        -63.04936
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Movement timing not specified (Molo W+Jump Throw(Pit Fire)). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_molotov",
+      "name": "Quad From Top Mid",
+      "position": [
+        1136.3479,
+        587.96875,
+        115.43015
+      ],
+      "viewangles": [
+        -19.87781,
+        -44.78748
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "/)Triple",
+      "position": [
+        1038.89,
+        1852.03,
+        144.031
+      ],
+      "viewangles": [
+        -34.10478,
+        143.2597
+      ],
+      "description": "Manual review: Technique or grenade type requires verification ((Smoke/Molotov)Triple: Throw). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Arches From Mid",
+      "position": [
+        844.30853,
+        711.96875,
+        96.03125
+      ],
+      "viewangles": [
+        -7.47701,
+        -44.1339
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Run + jump throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Coffin 4",
+      "position": [
+        423.748,
+        1761.96,
+        134.031
+      ],
+      "viewangles": [
+        -38.26396,
+        84.75744
+      ],
+      "grenade": {
+        "jump": true,
+        "strength": 0.5
+      },
+      "duck": true,
+      "description": "Manual review: Crouching eye height is not specified; re-record aim. Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "CT",
+      "position": [
+        -619.969,
+        437.031,
+        48.6467
+      ],
+      "viewangles": [
+        -38.59643,
+        58.27881
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Movement timing not specified (Smoke W+Jump Throw). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Deep CT Smoke",
+      "position": [
+        479.025,
+        2016.97,
+        136.031
+      ],
+      "viewangles": [
+        -33.29601,
+        47.90294
+      ],
+      "grenade": {
+        "jump": true,
+        "strength": 0.5
+      },
+      "description": "Manual review: Movement timing not specified (Smoke LMB+RMB+W+Jump Throw(Deep CT)). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Deep Mid: W",
+      "position": [
+        2292.06,
+        2027.69,
+        135.957
+      ],
+      "viewangles": [
+        -46.30845,
+        -137.48512
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Movement timing not specified ((Smoke)Deep Mid: W  +  JumpThrow). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Fast Mid 1",
+      "position": [
+        2493,
+        2090,
+        132.551
+      ],
+      "viewangles": [
+        -29.13894,
+        -140.10379
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Movement timing not specified (Smoke W+Jump Throw(Fast Mid)). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Fast Mid 2",
+      "position": [
+        2456.83,
+        2153.16,
+        132.077
+      ],
+      "viewangles": [
+        -29.4091,
+        -138.27249
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Movement timing not specified (Smoke W+Jump Throw(Fast Mid)). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Fast Mid 5-2",
+      "position": [
+        2292.06,
+        2027.69,
+        135.957
+      ],
+      "viewangles": [
+        -46.24262,
+        -137.41888
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Movement timing not specified (Smoke W+Jump Throw(Fast Mid)). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Fast Mid 6",
+      "position": [
+        2397,
+        2079,
+        132.768
+      ],
+      "viewangles": [
+        -27.45713,
+        -140.23045
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Movement timing not specified (Smoke W+Jump Throw(Fast Mid)). Aim calculated with 62-unit eye offset."
+    }
+  ],
+  "de_mirage": [
+    {
+      "weapon": "weapon_flashbang",
+      "name": "B Site From Back Alley",
+      "position": [
+        -161.02765,
+        575.50104,
+        -71.40076
+      ],
+      "viewangles": [
+        -16.7455,
+        -179.42151
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Run + jump throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_flashbang",
+      "name": "Top Mid From Triple",
+      "position": [
+        -877.53174,
+        -2367.06274,
+        -169.14831
+      ],
+      "viewangles": [
+        -13.40133,
+        60.32699
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Run + jump throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_hegrenade",
+      "name": "A Ramp HE from Jungle",
+      "position": [
+        -1119.97,
+        -1527.97,
+        -159.049
+      ],
+      "viewangles": [
+        15.49039,
+        -1.22483
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Movement timing not specified (W (hold till shadow) + Jumpthrow). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_hegrenade",
+      "name": "Window Multiple",
+      "position": [
+        -1247.97,
+        -924.031,
+        -167.969
+      ],
+      "viewangles": [
+        23.34939,
+        57.548
+      ],
+      "grenade": {
+        "jump": true,
+        "strength": 0
+      },
+      "duck": true,
+      "description": "Manual review: Crouching eye height is not specified; re-record aim. Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_molotov",
+      "name": "(Molo) CatWalk",
+      "position": [
+        -496.036,
+        -1509.67,
+        -39.9688
+      ],
+      "viewangles": [
+        9.34727,
+        104.72538
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Technique or grenade type requires verification (CatWalk; JumpThrow). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_molotov",
+      "name": "(Molo) Triple",
+      "position": [
+        -1271.48,
+        -1175.96,
+        -167.969
+      ],
+      "viewangles": [
+        -29.96422,
+        -54.6905
+      ],
+      "description": "Manual review: Technique or grenade type requires verification (Triple; Throw). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_molotov",
+      "name": "/) Jungle/Con",
+      "position": [
+        1238.24,
+        -1127.88,
+        -254.483
+      ],
+      "viewangles": [
+        -56.47533,
+        -166.5284
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Technique or grenade type requires verification ((Smoke/Molotov) Jungle/Con Jump throw). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_molotov",
+      "name": "/)Market Door",
+      "position": [
+        -160.748,
+        887.969,
+        -135.328
+      ],
+      "viewangles": [
+        -41.91503,
+        -151.90132
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Technique or grenade type requires verification ((Smoke/Molotov)Market Door Jump throw). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_molotov",
+      "name": "A Ramp From Triple Box",
+      "position": [
+        -897.98602,
+        -2331.1355,
+        -168.9933
+      ],
+      "viewangles": [
+        -16.46925,
+        43.68307
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_molotov",
+      "name": "Bench Molo",
+      "position": [
+        -1388.1,
+        798.061,
+        -74.5617
+      ],
+      "viewangles": [
+        -8.35337,
+        -160.05857
+      ],
+      "description": "Manual review: Movement timing not specified (W 0.1s + Throw). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_molotov",
+      "name": "Market Molo",
+      "position": [
+        -1458.06,
+        -816.872,
+        -167.529
+      ],
+      "viewangles": [
+        -4.22164,
+        151.15302
+      ],
+      "description": "Manual review: Movement timing not specified (W 0.2s + Throw). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_molotov",
+      "name": "Top Mid Boxes From Window Blind",
+      "position": [
+        -1247.96875,
+        -924.03125,
+        -167.96875
+      ],
+      "viewangles": [
+        -17.39113,
+        0.42671
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_molotov",
+      "name": "Under Balk Molo",
+      "position": [
+        600.07,
+        -2224.06,
+        -39.9688
+      ],
+      "viewangles": [
+        -8.59531,
+        -164.61211
+      ],
+      "description": "Manual review: Movement timing not specified (W 0.75s + Throw). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_molotov",
+      "name": "Van From B Apts",
+      "position": [
+        -1042.11291,
+        641.8233,
+        -79.93916
+      ],
+      "viewangles": [
+        -6.91465,
+        172.80748
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_molotov",
+      "name": "Window From Top Mid Boxes",
+      "position": [
+        502.96875,
+        -629.50415,
+        -160.51727
+      ],
+      "viewangles": [
+        -13.77097,
+        179.75151
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "(Smoke) Apps",
+      "position": [
+        -1710.97,
+        -1208.03,
+        -255.077
+      ],
+      "viewangles": [
+        -38.90188,
+        67.57329
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "duck": true,
+      "description": "Manual review: Crouching eye height is not specified; re-record aim. Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "(Smoke) Palace",
+      "position": [
+        -897.424,
+        -2386.82,
+        -167.969
+      ],
+      "viewangles": [
+        -6.25952,
+        59.91245
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Movement timing not specified (W  +  Jump Throw). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "/)Market Door",
+      "position": [
+        -160.748,
+        887.969,
+        -135.328
+      ],
+      "viewangles": [
+        -41.91503,
+        -151.90132
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Technique or grenade type requires verification ((Smoke/Molotov)Market Door Jump throw). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "B Short",
+      "position": [
+        1239.97,
+        -1159.97,
+        -246.394
+      ],
+      "viewangles": [
+        -43.3765,
+        155.131
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Movement timing not specified (Smoke W+Jump Throw(B Short)). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Back Apts From B Site",
+      "position": [
+        -2268.78003,
+        587.17676,
+        -157.04605
+      ],
+      "viewangles": [
+        -10.28883,
+        -0.82449
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Run + jump throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Connector",
+      "position": [
+        32.0129,
+        -2375.97,
+        -39.9688
+      ],
+      "viewangles": [
+        -11.03177,
+        82.86998
+      ],
+      "description": "Manual review: Movement timing not specified (Smoke Run+Throw). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "CT - Runthrow",
+      "position": [
+        815.372,
+        -1498.74,
+        -108.969
+      ],
+      "viewangles": [
+        -61.32048,
+        -151.15807
+      ],
+      "description": "Manual review: Movement timing not specified ((Smoke) CT - Runthrow). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Fast Mid Cross 6",
+      "position": [
+        1216,
+        -307,
+        -164.814
+      ],
+      "viewangles": [
+        -55.88624,
+        -170.65206
+      ],
+      "grenade": {
+        "jump": true,
+        "strength": 0.5
+      },
+      "description": "Manual review: Movement timing not specified (Smoke LMB+RMB+W+Jump Throw(Mid Cross)). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Jungle 1",
+      "position": [
+        1296,
+        -352,
+        -167.969
+      ],
+      "viewangles": [
+        -42.34874,
+        -174.06978
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Movement timing not specified (Smoke W+Jump Throw(Window)). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Jungle 2",
+      "position": [
+        1296,
+        32,
+        -167.969
+      ],
+      "viewangles": [
+        -30.57836,
+        -165.31795
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Movement timing not specified (Smoke W+Jump Throw(Window)). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Jungle 3",
+      "position": [
+        1216,
+        -16,
+        -163.969
+      ],
+      "viewangles": [
+        -44.78894,
+        -166.86838
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Movement timing not specified (Smoke W+Jump Throw(Window)). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Jungle 4-1",
+      "position": [
+        1216,
+        -115,
+        -163.969
+      ],
+      "viewangles": [
+        -43.6449,
+        -168.12679
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Movement timing not specified (Smoke W+Jump Throw(Window)). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Jungle 4-2",
+      "position": [
+        1216,
+        -115,
+        -163.969
+      ],
+      "viewangles": [
+        -45.96135,
+        -168.12677
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Movement timing not specified (Smoke W+Jump Throw(Window)). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Jungle 5",
+      "position": [
+        1216,
+        -211,
+        -163.969
+      ],
+      "viewangles": [
+        -45.94158,
+        -170.45187
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Movement timing not specified (Smoke W+Jump Throw(Window)). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "jungle smoke",
+      "position": [
+        360.075,
+        -691.969,
+        -163.355
+      ],
+      "viewangles": [
+        -47.41031,
+        -151.68569
+      ],
+      "description": "Manual review: Technique or grenade type requires verification (jungle smoke; throw). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Palace Entry",
+      "position": [
+        377.75,
+        -2127.97,
+        -39.9688
+      ],
+      "viewangles": [
+        -6.65276,
+        -125.14501
+      ],
+      "description": "Manual review: Technique or grenade type requires verification ((smoke) Palace Entry; throw). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Perfect Short Left Smoke",
+      "position": [
+        -160.031,
+        887.969,
+        -135.328
+      ],
+      "viewangles": [
+        -51.85148,
+        -159.46161
+      ],
+      "grenade": {
+        "jump": true,
+        "strength": 0.5
+      },
+      "description": "Manual review: Movement timing not specified (LMB+RMB+W+Jump Throw(Short Left Perfect)). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Short Left Smoke",
+      "position": [
+        496.033,
+        679.969,
+        -135.969
+      ],
+      "viewangles": [
+        -41.569,
+        -165.90565
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Technique or grenade type requires verification (short left; jumpthrow). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Short Right Smoke",
+      "position": [
+        497.055,
+        582.778,
+        -123.969
+      ],
+      "viewangles": [
+        -50.9149,
+        -174.6653
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Technique or grenade type requires verification (short right; jumpthrow). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Short+Window WaterFall 1",
+      "position": [
+        -623.409,
+        615.969,
+        -78.9718
+      ],
+      "viewangles": [
+        -75.9773,
+        167.93467
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Movement timing not specified (Smoke A+Jump Throw(ShortWindow/Low Success)). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Window Crouch",
+      "position": [
+        343.302,
+        -621.619,
+        -162.332
+      ],
+      "viewangles": [
+        -38.85335,
+        178.35998
+      ],
+      "duck": true,
+      "description": "Manual review: Crouching eye height is not specified; re-record aim. Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Window From T Spawn 1",
+      "position": [
+        1296,
+        32,
+        -167.96875
+      ],
+      "viewangles": [
+        -28.91265,
+        -165.95821
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Run + jump throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Window From T Spawn 10",
+      "position": [
+        1135.99585,
+        -256,
+        -164.83636
+      ],
+      "viewangles": [
+        -27.58281,
+        -171.1586
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Run + jump throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Window From T Spawn 2",
+      "position": [
+        1296,
+        -352,
+        -167.96875
+      ],
+      "viewangles": [
+        -42.45508,
+        -173.2469
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Run + jump throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Window From T Spawn 3",
+      "position": [
+        1216,
+        -16,
+        -165.9369
+      ],
+      "viewangles": [
+        -44.58396,
+        -165.67226
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Run + jump throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Window From T Spawn 4",
+      "position": [
+        1216,
+        -115,
+        -166.95316
+      ],
+      "viewangles": [
+        -44.46188,
+        -167.66644
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Run + jump throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Window From T Spawn 5",
+      "position": [
+        1216,
+        -211,
+        -164.61621
+      ],
+      "viewangles": [
+        -46.03189,
+        -170.31622
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Run + jump throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Window From T Spawn 6",
+      "position": [
+        1216.00012,
+        -307.00024,
+        -164.81445
+      ],
+      "viewangles": [
+        -46.43268,
+        -170.92735
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Run + jump throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Window From T Spawn 7",
+      "position": [
+        1135.99731,
+        32.00264,
+        -164.78845
+      ],
+      "viewangles": [
+        -45.47982,
+        -164.37662
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Run + jump throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Window From T Spawn 8",
+      "position": [
+        1136.04919,
+        -63.97284,
+        -164.69977
+      ],
+      "viewangles": [
+        -42.43249,
+        -166.29875
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Run + jump throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Window From T Spawn 9",
+      "position": [
+        1136.05261,
+        -160.01746,
+        -164.66762
+      ],
+      "viewangles": [
+        -42.8787,
+        -168.19243
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Run + jump throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Window From T Spawn C",
+      "position": [
+        1389.43628,
+        70.94344,
+        -167.96875
+      ],
+      "viewangles": [
+        -28.89967,
+        -162.63278
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Run + jump throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Window Multiple",
+      "position": [
+        -1247.97,
+        -924.031,
+        -167.969
+      ],
+      "viewangles": [
+        23.34939,
+        57.548
+      ],
+      "grenade": {
+        "jump": true,
+        "strength": 0
+      },
+      "duck": true,
+      "description": "Manual review: Crouching eye height is not specified; re-record aim. Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Window+Short WaterFall",
+      "position": [
+        -471.722,
+        624.233,
+        -80.6581
+      ],
+      "viewangles": [
+        -72.78998,
+        -177.31814
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Technique or grenade type requires verification (Smoke Jump Throw(Might Fail)-Short+Window). Aim calculated with 62-unit eye offset."
+    }
+  ],
+  "de_nuke": [
+    {
+      "weapon": "weapon_flashbang",
+      "name": "Hut From Lobby A",
+      "position": [
+        85.4912,
+        -793.82959,
+        -415.96875
+      ],
+      "viewangles": [
+        -2.91661,
+        -61.27523
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_flashbang",
+      "name": "Ramp From Trophy",
+      "position": [
+        217.82991,
+        -390.02649,
+        -415.96875
+      ],
+      "viewangles": [
+        -1.79181,
+        106.17512
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_flashbang",
+      "name": "Ramp Smoke",
+      "position": [
+        251.969,
+        -463.969,
+        -415.969
+      ],
+      "viewangles": [
+        -3.90897,
+        105.56284
+      ],
+      "description": "Manual review: Movement timing not specified (Smoke Run Throw(Can use flash too)). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_flashbang",
+      "name": "T Red From Under Silo",
+      "position": [
+        -228.6839,
+        -1719.73816,
+        -415.96875
+      ],
+      "viewangles": [
+        -6.32325,
+        -65.39557
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_molotov",
+      "name": "(Molo) Squeaky all",
+      "position": [
+        -32.6382,
+        -794.849,
+        -21.9688
+      ],
+      "viewangles": [
+        -7.19871,
+        -34.31253
+      ],
+      "description": "Manual review: Movement timing not specified (w 0.5 and throw). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_molotov",
+      "name": "Hut Ful Burn",
+      "position": [
+        -25.0166,
+        -932.914,
+        -21.9688
+      ],
+      "viewangles": [
+        -7.04577,
+        -34.05058
+      ],
+      "description": "Manual review: Movement timing not specified (Molo Run 1 Step Throw). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "(Smoke) B entrance",
+      "position": [
+        522.848,
+        656.458,
+        -479.969
+      ],
+      "viewangles": [
+        -9.04023,
+        -111.57558
+      ],
+      "duck": true,
+      "description": "Manual review: Crouching eye height is not specified; re-record aim. Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "(Smoke) B entrance",
+      "position": [
+        1213.33,
+        -29.1028,
+        -415.969
+      ],
+      "viewangles": [
+        -8.05088,
+        170.62733
+      ],
+      "description": "Manual review: Movement timing not specified (W 1 second and throw). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "(Smoke) Silo T Red",
+      "position": [
+        -566.996,
+        -1456.56,
+        -415.969
+      ],
+      "viewangles": [
+        -3.92683,
+        -55.42348
+      ],
+      "description": "Manual review: Movement timing not specified (W 2 sec  +  throw). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "A Site Cylinders",
+      "position": [
+        -1180.03,
+        -1263.97,
+        -319.969
+      ],
+      "viewangles": [
+        -14.67148,
+        22.91697
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Technique or grenade type requires verification (Smoke Jump Throw(BREAK GLASS 1ST)). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Double Doors From B Ramp",
+      "position": [
+        402.87262,
+        12.14925,
+        -639.96875
+      ],
+      "viewangles": [
+        5.72898,
+        -59.94768
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Fast Rush Vent",
+      "position": [
+        -1202.44,
+        -876.03,
+        -415.969
+      ],
+      "viewangles": [
+        -19.03627,
+        -10.52572
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Movement timing not specified (Smoke W+Jump Throw(Rush Vent & Can Aim Lower)). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Heaven Smoke",
+      "position": [
+        -335.969,
+        -900.249,
+        -171.969
+      ],
+      "viewangles": [
+        -23.63762,
+        2.51701
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Movement timing not specified (Smoke Run1Step+Jump Throw). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Main A: W 1 sec",
+      "position": [
+        -55.3999,
+        -2032.99,
+        -415.969
+      ],
+      "viewangles": [
+        -15.41805,
+        11.48454
+      ],
+      "description": "Manual review: Movement timing not specified ((Smoke)Main A: W 1 sec  +  Throw). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Outside Garage",
+      "position": [
+        -1567.99,
+        -1072.03,
+        -415.969
+      ],
+      "viewangles": [
+        -23.5804,
+        -20.30203
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Movement timing not specified (Smoke W+Jump Garage(RIGHT)). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Ramp From Trophy B",
+      "position": [
+        251.96802,
+        -463.70276,
+        -415.96875
+      ],
+      "viewangles": [
+        -1.62766,
+        107.36848
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Ramp Smoke",
+      "position": [
+        251.969,
+        -463.969,
+        -415.969
+      ],
+      "viewangles": [
+        -3.90897,
+        105.56284
+      ],
+      "description": "Manual review: Movement timing not specified (Smoke Run Throw(Can use flash too)). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "T Red From CT Red",
+      "position": [
+        1507.75183,
+        -1152.73926,
+        -415.97205
+      ],
+      "viewangles": [
+        1.68686,
+        -134.53032
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    }
+  ],
+  "de_overpass": [
+    {
+      "weapon": "weapon_hegrenade",
+      "name": "T Stairs From Mid",
+      "position": [
+        -2871.96875,
+        -1335.78638,
+        485.06384
+      ],
+      "viewangles": [
+        -8.2258,
+        -45.60517
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_molotov",
+      "name": "/)A GreenBox",
+      "position": [
+        -2567.99,
+        -1474.51,
+        438.636
+      ],
+      "viewangles": [
+        -15.20576,
+        86.75682
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Technique or grenade type requires verification ((Smoke/Molotov)A Smoke GreenBox: Jump Throw). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_molotov",
+      "name": "Molly CStair",
+      "position": [
+        -1743.03,
+        -1250.83,
+        100.031
+      ],
+      "viewangles": [
+        -30.35615,
+        118.8647
+      ],
+      "description": "Manual review: Technique or grenade type requires verification (Use Smoke and switch to molotov throw). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "/)A GreenBox",
+      "position": [
+        -2567.99,
+        -1474.51,
+        438.636
+      ],
+      "viewangles": [
+        -15.20576,
+        86.75682
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Technique or grenade type requires verification ((Smoke/Molotov)A Smoke GreenBox: Jump Throw). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Fountain From Bathroom",
+      "position": [
+        -2471.00439,
+        -765.18225,
+        436.03757
+      ],
+      "viewangles": [
+        -0.82839,
+        -124.7971
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Molly CStair",
+      "position": [
+        -1743.03,
+        -1250.83,
+        100.031
+      ],
+      "viewangles": [
+        -30.35615,
+        118.8647
+      ],
+      "description": "Manual review: Technique or grenade type requires verification (Use Smoke and switch to molotov throw). Aim calculated with 62-unit eye offset."
+    }
+  ],
+  "de_thera": [
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Mid Connector A Doors Smoke",
+      "position": [
+        2830,
+        -2426.84,
+        -131.719
+      ],
+      "viewangles": [
+        -44.28991,
+        79.58937
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Movement timing not specified (Mid Connector A Doors Smoke -  W + JumpThrow). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Mid Connector Z Giant Smoke",
+      "position": [
+        2809.97,
+        -2480.72,
+        -152.59
+      ],
+      "viewangles": [
+        -35.74983,
+        92.29915
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Movement timing not specified (Mid Connector Z Giant Smoke - W+ Jumpthrow). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Mid Deep Window",
+      "position": [
+        2809.95,
+        -2480.72,
+        -152.592
+      ],
+      "viewangles": [
+        -33.76581,
+        99.00921
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Movement timing not specified (Mid Deep Window Smoke - W+ Jumpthrow). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Piano A Smoke",
+      "position": [
+        2729.03,
+        -2480.69,
+        -152.577
+      ],
+      "viewangles": [
+        -33.82139,
+        82.88895
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Movement timing not specified (Piano A Smoke -  Walk + JumpThrow). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Piano A Smoke",
+      "position": [
+        3815.81,
+        -1472.95,
+        13.0313
+      ],
+      "viewangles": [
+        -13.52273,
+        105.82966
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "duck": true,
+      "description": "Manual review: Crouching eye height is not specified; re-record aim. Aim calculated with 62-unit eye offset."
+    }
+  ],
+  "de_train": [
+    {
+      "weapon": "weapon_flashbang",
+      "name": "B Site From Halls",
+      "position": [
+        -1145.96875,
+        -1175.82507,
+        -102.12875
+      ],
+      "viewangles": [
+        15.05852,
+        21.34578
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_flashbang",
+      "name": "Red Train From Connector",
+      "position": [
+        379.01596,
+        -548.03204,
+        -210.63907
+      ],
+      "viewangles": [
+        8.06785,
+        114.68578
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_molotov",
+      "name": "A Main From Connector B",
+      "position": [
+        459.48804,
+        -639.88043,
+        -216.12875
+      ],
+      "viewangles": [
+        -17.77968,
+        130.95326
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "A Main From Backsite",
+      "position": [
+        710.96625,
+        -217.96873,
+        -216.12875
+      ],
+      "viewangles": [
+        -22.37291,
+        152.99252
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "A Main From Connector B",
+      "position": [
+        214.03421,
+        -337.42041,
+        -217.8439
+      ],
+      "viewangles": [
+        -17.42157,
+        130.82434
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Run + jump throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Left Bomb From Halls",
+      "position": [
+        -1040.96863,
+        -1112.47656,
+        -154.12875
+      ],
+      "viewangles": [
+        3.36567,
+        24.27443
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Sidewalk From Halls",
+      "position": [
+        -922.03491,
+        -812.73206,
+        -154.12875
+      ],
+      "viewangles": [
+        21.39091,
+        -12.34503
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    }
+  ],
+  "de_vertigo": [
+    {
+      "weapon": "weapon_flashbang",
+      "name": "/) Mid",
+      "position": [
+        -2310.51,
+        745.031,
+        11744
+      ],
+      "viewangles": [
+        0.50995,
+        -60.8591
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Technique or grenade type requires verification ((Smoke/Flash) Mid Jumpthrow). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_flashbang",
+      "name": "/) Stairs",
+      "position": [
+        -2308.41,
+        745.028,
+        11744
+      ],
+      "viewangles": [
+        -29.508,
+        -54.42119
+      ],
+      "description": "Manual review: Technique or grenade type requires verification ((Smoke/Flash) Stairs Throw). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_flashbang",
+      "name": "CT Entrance",
+      "position": [
+        -2555.45,
+        397.968,
+        11745.4
+      ],
+      "viewangles": [
+        0.43545,
+        14.64515
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Technique or grenade type requires verification ((Smoke/Flash) CT Entrance Jumpthrow). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "/) Mid",
+      "position": [
+        -2310.51,
+        745.031,
+        11744
+      ],
+      "viewangles": [
+        0.50995,
+        -60.8591
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Technique or grenade type requires verification ((Smoke/Flash) Mid Jumpthrow). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "/) Stairs",
+      "position": [
+        -2308.41,
+        745.028,
+        11744
+      ],
+      "viewangles": [
+        -29.508,
+        -54.42119
+      ],
+      "description": "Manual review: Technique or grenade type requires verification ((Smoke/Flash) Stairs Throw). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "CT Entrance",
+      "position": [
+        -2555.45,
+        397.968,
+        11745.4
+      ],
+      "viewangles": [
+        0.43545,
+        14.64515
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Technique or grenade type requires verification ((Smoke/Flash) CT Entrance Jumpthrow). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Elevator",
+      "position": [
+        -656.028,
+        -1016.97,
+        11648
+      ],
+      "viewangles": [
+        -51.81613,
+        109.39773
+      ],
+      "grenade": {
+        "strength": 0.5
+      },
+      "description": "Manual review: Throw technique not specified. Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Elevator: Crouch + W",
+      "position": [
+        -1969.97,
+        -72.1672,
+        11776
+      ],
+      "viewangles": [
+        4.73311,
+        46.63997
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "duck": true,
+      "description": "Manual review: Movement timing not specified ((Smoke)Elevator: Crouch  +  W  +  Jump Throw). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Mid From CT",
+      "position": [
+        -1187.9696,
+        359.93985,
+        11776.03125
+      ],
+      "viewangles": [
+        6.06642,
+        -157.40343
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Mid Smoke Cover",
+      "position": [
+        -1680.03,
+        19.9688,
+        11776
+      ],
+      "viewangles": [
+        -2.5388,
+        167.68259
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Movement timing not specified (W  +  Jump Throw). Aim calculated with 62-unit eye offset."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Tarp From A Site",
+      "position": [
+        -503.96875,
+        -509.12299,
+        11776.03125
+      ],
+      "viewangles": [
+        -8.85882,
+        -147.82519
+      ],
+      "description": "Manual review: Running throw; run duration not provided."
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "name": "Top Mid From Mid",
+      "position": [
+        -1680.03052,
+        -55.78174,
+        11776.03125
+      ],
+      "viewangles": [
+        0.43007,
+        166.593
+      ],
+      "grenade": {
+        "jump": true
+      },
+      "description": "Manual review: Run + jump throw; run duration not provided."
+    }
+  ]
+}
